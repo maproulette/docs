@@ -149,6 +149,30 @@ details.language-picker a:hover {
   color: var(--mr-accent);
 }
 
+a.translate-link {
+  display: inline-flex;
+  align-items: center;
+  height: 2rem;
+  padding: 0 0.625rem;
+  border-radius: var(--mr-radius);
+  color: var(--mr-text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+a.translate-link:hover {
+  background: var(--mr-surface-hover);
+  color: var(--mr-text-strong);
+}
+
+@media (max-width: 47.99rem) {
+  a.translate-link {
+    display: none;
+  }
+}
+
 /* --------------------------------------------------------------- search --- */
 
 /* DocSearch mounts its own button here; size the slot like the app's global
