@@ -16,6 +16,8 @@ html {
 body {
   margin: 0;
   background: var(--mr-bg);
+  background-image: var(--mr-bg-gradient);
+  background-attachment: fixed;
   color: var(--mr-text);
   font-family: var(--mr-font-sans);
   font-size: 1rem;
@@ -46,6 +48,8 @@ body > header {
   top: 0;
   z-index: 30;
   background: var(--mr-bg);
+  background-image: var(--mr-bg-gradient);
+  background-attachment: fixed;
   border-bottom: 1px solid var(--mr-border);
 
   display: flex;
