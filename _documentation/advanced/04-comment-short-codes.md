@@ -23,7 +23,7 @@ Multiple elements can be combined in a single short-code by separating them with
 
 **Behavior:**
 
-OSM Element short-codes will be displayed as browser links to an Overpass Turbo page that will render the referenced element(s). However, if the reader has configured JOSM as their current MapRoulette editor, then clicking on the link will instead load the referenced elements into JOSM.
+OSM Element short-codes will be displayed as links to each referenced element on OpenStreetMap. However, if the reader has configured JOSM as their current MapRoulette editor, then clicking on the link will instead load the referenced elements into JOSM.
 
 ## Reference a map viewport
 

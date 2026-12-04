@@ -28,8 +28,10 @@ At the time of writing, the following shortcuts are available:
 | x           | Already Fixed [^1]                          |
 | d           | Can't Complete [^1]                         |
 | w           | Skip [^1]                                   |
+| Shift + Enter or Ctrl/⌘ + Enter | Submit the status confirmation |
 | ESC         | Close the built-in editor                   |
 | Shift + b   | Draw to select multiple tasks               |
+| ESC         | Cancel drawing                              |
 | b           | Show only the selected tasks [^2]           |
 | Del         | Work on the primary task only [^2]          |
 | Ctrl/⌘ + k  | Open the search box                         |
