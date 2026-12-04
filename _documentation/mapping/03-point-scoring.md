@@ -1,5 +1,5 @@
 ---
-title: Earning Points and Levelling Up
+title: Earning Points
 ---
 
 Points are awarded for each task that is completed as follows:
@@ -12,5 +12,5 @@ Points are awarded for each task that is completed as follows:
 | Can't Complete    |       1        |
 | Skipped           |       0        |
 
-Your points determine your mapper level, shown on your [Dashboard](/documentation/your-dashboard/). Each level takes more points to reach than the last.
+Your total points are shown on your [Dashboard](/documentation/your-dashboard/).
 

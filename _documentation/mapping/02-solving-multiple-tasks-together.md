@@ -14,5 +14,5 @@ The selected Tasks are now bundled into one Task, and are listed under **Bundled
 ![The Bundled Tasks list on the Features tab, with the primary task marked](/media/mr4-bundled-tasks-list.png){: .only-light}
 ![The Bundled Tasks list on the Features tab, with the primary task marked](/media/mr4-bundled-tasks-list-dark.png){: .only-dark}
 
-Solving this Bundled Task works the same as solving a single Task: the status and comment you set apply to every task in the bundle. If you change your mind, the same dropdown offers the option to unbundle the Tasks with **Work on only the primary task**, or you can choose **Remove from Bundle** on a single task.
+Solving this Bundled Task works the same as solving a single Task: the status and comment you set apply to every task in the bundle. A comment added on the **Comments** tab goes only to the task it shows, so open a task from the **Bundled Tasks** list to comment on it alone. If you change your mind, the same dropdown offers the option to unbundle the Tasks with **Work on only the primary task**, or you can choose **Remove from Bundle** on a single task.
 
