@@ -67,15 +67,6 @@ Go to your challenge's Manage page. The task table lists the tasks inside the cu
 
 > The table loads tasks in batches as you scroll, so the header checkbox only selects the tasks that have loaded so far. Narrow with the filters first if you want to be sure of what you're acting on.
 
-### Apply an action
+### Change status
 
-With tasks selected, a toolbar lets you:
-
-- **Change status** of every selected task
-- **Archive** or **Unarchive** them
-- **Delete** them
-
-**Delete cannot be undone.** You'll be asked to confirm first.
-
-![The confirmation shown before deleting the selected tasks](/media/mr4-bulk-delete-confirm.png){: .only-light}
-![The confirmation shown before deleting the selected tasks](/media/mr4-bulk-delete-confirm-dark.png){: .only-dark}
+With tasks selected, click **Change status** in the toolbar that appears, pick a status and click **Save**. **Clear selection** deselects them all.

@@ -12,6 +12,8 @@ The initial implementation allows various kinds of data to be attached, but only
 
 Each GeoJSON Feature (or FeatureCollection) representing a task can have an embedded `attachments` object containing an array of supplemental data attachments. These can include things such as reference layers to display in editors, useful street-level imagery to show to the mapper, or even arbitrary data blobs intended for consumption by external processes.
 
+> Note: task files uploaded on the website are rejected if their features have `attachments`, so attachments can only be added through the MapRoulette API
+
 ```json
 {
   ...

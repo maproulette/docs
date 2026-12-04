@@ -2,8 +2,7 @@
 title: Defining A Sourced Date For Your Tasks
 ---
 
-When you [rebuild a challenge's tasks](/documentation/rebuilding-challenge-tasks/) from an uploaded GeoJSON file, MapRoulette asks you to define a date on which the tasks are sourced. This records the vintage of the original source data that the task was created from.
+A challenge can record the date on which its task data was sourced. This records the vintage of the original source data that the tasks were created from. To set it, [bulk edit](/documentation/bulk-editing-challenges/) the challenge and fill in **Data origin date**.
 
-![The Rebuild Challenge Tasks dialog with Date data was sourced filled in](/media/mr4-rebuild-tasks-dialog.png){: .only-light}
-![The Rebuild Challenge Tasks dialog with Date data was sourced filled in](/media/mr4-rebuild-tasks-dialog-dark.png){: .only-dark}
-
+![The bulk edit page with the Data origin date field filled in](/media/mr4-bulk-edit-data-origin-date.png){: .only-light}
+![The bulk edit page with the Data origin date field filled in](/media/mr4-bulk-edit-data-origin-date-dark.png){: .only-dark}
