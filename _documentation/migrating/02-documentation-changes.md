@@ -39,18 +39,21 @@ These pages describe features that aren't in MapRoulette 4, and their old links 
 - Reviewing (only available through a review plugin)
 - MapRoulette Tags
 - Hosting Remote GeoJSON with Gists
+- Searchbox Short-Commands
 - Help Us Translate Our Documentation
 
 ## Renamed pages
 
 - Rapid Editor is now [Editing inside MapRoulette](/documentation/id-editor/). Old links redirect.
 - Challenge Flagging is now [Filing a Challenge Report](/documentation/challenge-flagging/).
+- Earning Points and Levelling Up is now [Earning Points](/documentation/point-scoring/).
 
 ## New pages
 
 - [Moving from MapRoulette 3 to MapRoulette 4](/documentation/maproulette-3-to-4/)
 - [Runtime Configuration](/documentation/runtime-configuration/)
 - [Super Admin](/documentation/super-admin/)
+- [Access Tokens](/documentation/access-tokens/)
 
 ## Translations
 

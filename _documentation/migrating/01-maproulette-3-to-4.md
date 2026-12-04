@@ -19,7 +19,7 @@ MapRoulette 4 is a new frontend on the same server, so your account, projects, c
 | Reviewing tasks | Only available if your deployment enables plugins and loads a review plugin |
 | Global, challenge and project leaderboards | Not available |
 | API key in user settings | Access tokens under **Account Settings → Access tokens**. They only work with `/api/v3/` endpoints |
-| `m/`, `n/` and `p/` search commands | `p/` is now `p:`. `n/` place search moved to [Explore Challenges](/documentation/discovering-challenges/). `m/` coordinate jumps are gone. See [Searchbox Short Commands](/documentation/searchbox-short-commands/) |
+| `m/`, `n/` and `p/` search commands | Not available. The search box finds challenges and projects by name, or by Id. Place search moved to [Explore Challenges](/documentation/discovering-challenges/) |
 
 ## For challenge managers
 
