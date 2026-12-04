@@ -2,7 +2,7 @@
 title: Projects and Project Managers
 ---
 
-MapRoulette provides lots of project and team tooling for users to collaborate. One feature that assists with this is the **Managers and teams** dialog in the Project overview page. Every challenge belongs to a project, and you can find the projects you manage under **Manage → Projects** in the user menu.
+MapRoulette provides lots of project and team tooling for users to collaborate. One feature that assists with this is the **Managers and teams** dialog in the Project overview page. Every challenge belongs to a project, and you can find the projects you manage by choosing **Manage** in the user menu and then the **Projects** tab.
 
 ![A project page with its actions and its challenges](/media/mr4-manage-project.png){: .only-light}
 ![A project page with its actions and its challenges](/media/mr4-manage-project-dark.png){: .only-dark}
@@ -33,3 +33,7 @@ An Admin has the ability to remove a user or team from the project.
 ## Removing an admin
 
 A project always requires at least one admin, so once another user is assigned **Admin**, other admins will be able to be demoted.
+
+## Challenge managers
+
+A challenge's **Managers** button on its management page gives a user or team a role on that challenge alone. Anyone who manages the parent project already has access to its challenges.
