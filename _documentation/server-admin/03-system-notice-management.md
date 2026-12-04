@@ -27,7 +27,7 @@ Example JSON:
 }
 ```
 
-Only future notices are displayed to users, based on each notice's `expirationTimestamp`. Logged-in users are given the option of acknowledging/dismissing each notice, and will not be shown the notice again once acknowledged.
+Only future notices are displayed to users, based on each notice's `expirationTimestamp`. Users can dismiss each notice. A logged-in user's dismissal is saved to their account, so they won't be shown that notice again; a logged-out visitor's lasts until they reload the page.
 
 The message may contain markdown.
 
