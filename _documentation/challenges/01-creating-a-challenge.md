@@ -18,12 +18,16 @@ This [Overpass query](https://overpass-turbo.eu/?Q=area%5Bname%3D%22United%20Sta
 area[name="United States of America"]->.a; node["highway"="motorway_junction"]["name"](area.a); out meta;
 ```
 
-With that query in hand, open the user menu and choose **Manage**, then **Projects**. Challenges live inside projects, so if you don't have one yet, click **Create Project**. Otherwise open the project that should hold your new challenge and click **Create challenge**.
+With that query in hand, open the user menu and choose **Manage**, then click **Create Challenge**. Challenges live inside projects, so if you don't have one yet, create it first on the **Projects** tab with **Create Project**. You can also click **Create challenge** on a project's page.
+
+Creating a challenge takes three steps. First choose where the tasks come from: **An Overpass query** or **A GeoJSON file**. Then supply the tasks. For a query, paste it into the editor, click **Run query** and check the results on the map before clicking **Next**. See [Using Overpass to create Challenges](/documentation/using-overpass-to-create-challenges/) for more. For a file, choose or drop it, and check the preview map. See [Line-by-Line GeoJSON Format](/documentation/line-by-line-geojson/) for what the file should contain. Make sure that the tasks are only the nodes or ways that you want mappers to review, and ideally no more than a couple thousand.
+
+The last step is the challenge's details.
 
 ![The challenge form](/media/mr4-create-challenge-form.png){: .only-light}
 ![The challenge form](/media/mr4-create-challenge-form-dark.png){: .only-dark}
 
-At the top you enter the title, description and instruction for your challenge, as well as some metadata that will be used to help others find it and identify edits made by mappers using the Challenge:
+At the top you pick the project and enter the title, description and instructions for your challenge, as well as some metadata that will be used to help others find it and identify edits made by mappers using the Challenge:
 
 - **Name** A descriptive name for the challenge. I used Review named motorway junctions in USA. A good title describes what the challenge is about in a few words.
 - **Description** Some text to describe in more words what the challenge is about. This field supports markdown and appears on the challenge page when mappers browse for interesting challenges:
@@ -37,13 +41,11 @@ I used Motorway junction nodes are not commonly tagged with name. This challenge
 - **Category** This helps the user find challenges they are interested in. There is a dropdown menu on the main Challenge list that lets users narrow down the list by category. For this challenge I used Roads / Pedestrian / Cycleways.
 - **Keywords** These also help users find interesting challenges. I used `junction`, `name`, `motorway` and `exit`.
 
-When all this is filled out, further down the form you supply the source data for the tasks. This can be a GeoJSON file or URL, or an Overpass query. If you use an Overpass query, make sure you don't use any Overpass Turbo specific language such as `geocodeArea:...`. Test your query in Overpass Turbo first. See [Using Overpass to create Challenges](/documentation/using-overpass-to-create-challenges/) for more. Make sure that the query only returns the nodes or ways that you want mappers to review, and ideally the number of objects returned should be no more than a couple thousand.
+The rest of the form is optional: a [team](/documentation/teams/) to own the challenge and a [basemap](/documentation/setting-basemap-for-challenge/). Finally, confirm that you have read OpenStreetMap's [Automated Edits code of conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct).
 
-The rest of the form is optional: a [team](/documentation/teams/) to own the challenge, a [basemap](/documentation/setting-basemap-for-challenge/), and the [task identifier](/documentation/setting-external-task-identifiers/) property. Finally, confirm that you have read OpenStreetMap's [Automated Edits code of conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct).
-
-When you click **Create Challenge**, MapRoulette will query Overpass in the background and populate your challenge. Depending on how heavy the Overpass query is, this can take a few seconds to a couple of minutes. When it finishes, you will see a map with your tasks, a complete list of tasks and some more challenge information.
+When you click **Create Challenge**, MapRoulette creates the challenge and uploads its tasks, which takes a few seconds. You will then see a map with your tasks, a complete list of tasks and some more challenge information.
 
 ![A challenge's management page after its tasks are built](/media/mr4-manage-challenge.png){: .only-light}
 ![A challenge's management page after its tasks are built](/media/mr4-manage-challenge-dark.png){: .only-dark}
 
-You can now click **Browse challenge** to go directly to your challenge and try it out!
+You can now click **View challenge page** to go directly to your challenge and try it out!
