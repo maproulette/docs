@@ -9,16 +9,16 @@ How do you find things that you are interested in fixing? MapRoulette offers a n
 
 # Sorting
 
-The Challenge list has a default sorting strategy that puts your saved Challenges, then Featured and Popular Challenges at the top of the list. Featured Challenges are interesting Challenges that are hand-picked by the OSM community, and Popular Challenges are the ones that have seen the most activity recently. You can use the **Sort by** dropdown menu at the top of the Challenge list to sort the list by other criteria.
+The Challenge list is sorted by **Recommended** by default, which puts your saved Challenges, then Featured and Popular Challenges at the top of the list. Featured Challenges are interesting Challenges that are hand-picked by the OSM community, and Popular Challenges are the ones that have seen the most activity recently. You can use the **Sort by** dropdown menu at the top of the Challenge list to sort the list by other criteria.
 
 ![The Sort by menu open on Explore Challenges](/media/mr4-explore-sort.png){: .only-light}
 ![The Sort by menu open on Explore Challenges](/media/mr4-explore-sort-dark.png){: .only-dark}
 
 # Filtering
 
-MapRoulette offers powerful filters to help you uncover Challenges you may be interested in. There are five types of filters at the moment: Topic, Difficulty, Custom Categorization Keywords, Text, and Location.
+MapRoulette offers filters to help you uncover Challenges you may be interested in. There are four types of filters at the moment: Topic, Difficulty, Text, and Location.
 
-You can combine these filters as you wish. Topic, Difficulty, Custom Categorization Keywords and **Global** only apply when the list is shown without the map. Use the view buttons at the right end of the filter bar to switch between a grid with a map, a grid, and a list.
+You can combine these filters as you wish. Topic, Difficulty and **Global** only apply when the list is shown without the map. Use the view buttons at the right end of the filter bar to switch between a grid with a map, a grid, and a list. On a small screen, the filters are behind the **Filters** button.
 
 ## By Topic
 
@@ -34,18 +34,9 @@ When someone creates a Challenge, they decide if this is an Easy, Normal, or Exp
 ![The Difficulty menu open with Any, Easy, Normal and Expert](/media/mr4-explore-difficulty.png){: .only-light}
 ![The Difficulty menu open with Any, Easy, Normal and Expert](/media/mr4-explore-difficulty-dark.png){: .only-dark}
 
-## By Custom Categorization Keywords
-
-When a challenge is created, the challenge owner has the opportunity to create categorization keywords. This filter allows users to create custom keyword filters that can be used to filter for challenges with matching categorization keywords.
-
-![The Categorize menu open, with three saved keywords and the Add box](/media/mr4-explore-categorize.png){: .only-light}
-![The Categorize menu open, with three saved keywords and the Add box](/media/mr4-explore-categorize-dark.png){: .only-dark}
-
-The categorization keywords being sorted through are declared in the **Additional Categorization Keywords** field of the challenge creation form.
-
 ## By Text or Id
 
-You can type any text you want into the search box at the top to find Challenges, Projects, and Tasks. The search will look at the names of Challenges and Projects, and will search for a task by its Id. You can also open it with <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac). See [Searchbox Short Commands](/documentation/searchbox-short-commands/) for more.
+You can type any text you want into the search box at the top to find Challenges and Projects by name. Enter a number to find the Project, Challenge or Task with that Id. You can also jump to the search box with <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac).
 
 ## By Location
 
@@ -54,4 +45,4 @@ MapRoulette Challenges cover the entire world. But if you only want to filter fo
 ![Explore Challenges filtered to Salt Lake City, with the city's boundary drawn on the map](/media/mr4-explore-location.png){: .only-light}
 ![Explore Challenges filtered to Salt Lake City, with the city's boundary drawn on the map](/media/mr4-explore-location-dark.png){: .only-dark}
 
-Challenges that cover very large areas are marked as global, and are hidden by default. Turn on **Global** to include them.
+Challenges that cover very large areas are marked as global, and are included by default. Turn off **Global** to hide them from the list.
