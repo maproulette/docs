@@ -38,6 +38,7 @@ These pages describe features that aren't in MapRoulette 4, and their old links 
 - Virtual Projects
 - Reviewing (only available through a review plugin)
 - MapRoulette Tags
+- Hosting Remote GeoJSON with Gists
 - Help Us Translate Our Documentation
 
 ## Renamed pages
