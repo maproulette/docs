@@ -2,25 +2,28 @@
 title: Your Dashboard
 ---
 
-When signed into MapRoulette, you'll have access to your dashboard from **Dashboard** in the top navigation. In the dashboard you can view your saved challenges, current level, recent activity, and the teams you are in.
+When signed into MapRoulette, you'll have access to your dashboard from **Dashboard** in the top navigation. In the dashboard you can view your profile and achievements, saved challenges, recent activity, top challenges, and the teams you are in.
 
-![The dashboard: saved challenges, profile and level, contributions with locked tasks, and teams](/media/mr4-dashboard.png){: .only-light}
-![The dashboard: saved challenges, profile and level, contributions with locked tasks, and teams](/media/mr4-dashboard-dark.png){: .only-dark}
+![The dashboard: profile and achievements, saved challenges, recent activity with locked tasks, top challenges and teams](/media/mr4-dashboard.png){: .only-light}
+![The dashboard: profile and achievements, saved challenges, recent activity with locked tasks, top challenges and teams](/media/mr4-dashboard-dark.png){: .only-dark}
+
+## Your profile
+
+The top of the dashboard shows your points, how many tasks you've completed, and a link to your OpenStreetMap profile. See [Earning Points](/documentation/point-scoring/) for how points are awarded.
+
+Below that are your achievements. Ones you haven't earned yet are greyed out; hover over a badge to see its name. When you earn a new one, MapRoulette shows a pop-up message.
 
 ## Saved Challenges
 
-Challenges you've saved show up here so you can easily pick up where you left off. You can save a challenge from its page, which you can find through [Explore Challenges](/documentation/discovering-challenges/).
+Challenges you've saved show up here so you can easily pick up where you left off. You can save a challenge with **Save** on its page, which you can find through [Explore Challenges](/documentation/discovering-challenges/).
 
-## Your profile and level
+## Recent activity
 
-Increase your level by completing tasks! Click your level to see how many points you need for the next one. See [Earning Points and Levelling Up](/documentation/point-scoring/) for how points are awarded.
+Any tasks you currently have locked are listed at the top, so you can jump back in to finish them. Below that, this section shows your recent work on Challenges.
 
-![The Mapper Level System dialog](/media/mr4-dashboard-level-system.png){: .only-light}
-![The Mapper Level System dialog](/media/mr4-dashboard-level-system-dark.png){: .only-dark}
+## Top challenges
 
-## Contributions
-
-Any tasks you currently have locked are listed at the top, so you can jump back in to finish or unlock them. Below that, this section shows all of your personal recent contributions on Challenges.
+The challenges you've worked on most.
 
 ## Teams
 
