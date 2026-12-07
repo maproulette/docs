@@ -1,9 +1,12 @@
 <header>
-  <a href="{% if page.lang %}/{{ page.lang }}/{% else %}/{% endif %}">
-    <img src="/assets/logo.svg" width="225" alt="MapRoulette"/>
+  <a class="site-brand" href="{% if page.lang %}/{{ page.lang }}/{% else %}/{% endif %}" rel="home">
+    {% include logomark.svg %}
+    <span class="site-brand-name">MapRoulette <span class="site-brand-suffix">Docs</span></span>
   </a>
-  <div class="right">
-    <div id="docsearch"></div>
+
+  <div class="site-search" id="docsearch"></div>
+
+  <div class="header-actions">
     {% if page.variants.size > 1 %}
       <details class="language-picker">
         <summary>{{ page.variants.size }} languages</summary>
@@ -17,8 +20,35 @@
         </ul>
       </details>
     {% else %}
-      <a href="/en-US/documentation/translate-docs/">Help translate!</a>
+      <a class="translate-link" href="/en-US/documentation/translate-docs/">Help translate!</a>
     {% endif %}
+    <div class="theme-switcher" role="group" aria-label="Theme">
+      <span class="theme-switcher-thumb"></span>
+      <button type="button" value="system" aria-label="System theme">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+      </button>
+      <button type="button" value="light" aria-label="Light theme">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button type="button" value="dark" aria-label="Dark theme">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
     </div>
   </div>
 </header>
+
+<script>
+  {
+    const root = document.documentElement;
+    const buttons = document.querySelectorAll(".theme-switcher button");
+    const update = () => buttons.forEach((b) => b.setAttribute("aria-pressed", b.value === root.dataset.scheme));
+    buttons.forEach((b) =>
+      b.addEventListener("click", () => {
+        root.dataset.scheme = b.value;
+        update();
+        localStorage.scheme = b.value;
+      })
+    );
+    update();
+  }
+</script>

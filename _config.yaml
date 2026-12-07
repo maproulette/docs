@@ -30,7 +30,7 @@ sections:
   - creating-challenges
   - teams
   - server-admin
-          
+
 defaults:
   - scope: { path: "" } # empty string matches all files in the project
     values:

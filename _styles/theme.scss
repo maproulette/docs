@@ -1,0 +1,88 @@
+/* colors from the app's src/styles/palette.css */
+
+:root {
+  color-scheme: light dark;
+
+  --steel-50: oklch(97.5% 0.0062 255.47);
+  --steel-100: oklch(95.26% 0.0114 252.09);
+  --steel-200: oklch(90.44% 0.0227 260.72);
+  --steel-300: oklch(83.14% 0.035 257.86);
+  --steel-400: oklch(70.03% 0.0483 257.61);
+  --steel-500: oklch(56.05% 0.0583 257.38);
+  --steel-600: oklch(46.01% 0.0625 258);
+  --steel-700: oklch(36.94% 0.0637 258.28);
+  --steel-800: oklch(30.1% 0.0689 257.37);
+  --steel-900: oklch(23.44% 0.0497 257.55);
+  --steel-950: oklch(19.03% 0.0389 257.07);
+  --mint-300: oklch(88.37% 0.1455 147.91);
+  --mint-500: oklch(72.37% 0.2209 149.28);
+  --mint-700: oklch(52.71% 0.1551 149.77);
+
+  --bg: light-dark(white, var(--steel-950));
+  --bg-gradient: linear-gradient(
+    to right,
+    light-dark(white, oklch(0.29 0.05 168)),
+    light-dark(white, oklch(0.215 0.05 252))
+  );
+  --surface: light-dark(white, color-mix(in oklab, var(--steel-950) 50%, transparent));
+  --surface-subtle: light-dark(var(--steel-50), color-mix(in oklab, var(--steel-950) 45%, transparent));
+  --popover: light-dark(white, #071d29);
+
+  --text: light-dark(black, white);
+  --text-muted: light-dark(var(--steel-600), var(--steel-300));
+  --text-faint: light-dark(var(--steel-500), var(--steel-400));
+
+  --border: light-dark(var(--steel-200), var(--steel-700));
+  --border-strong: light-dark(var(--steel-300), var(--steel-600));
+
+  --accent: light-dark(var(--mint-700), var(--mint-300));
+  --accent-subtle: color-mix(in oklab, light-dark(var(--mint-500), var(--mint-300)) 14%, transparent);
+  --ring: light-dark(var(--mint-500), var(--mint-300));
+
+  --info: light-dark(oklch(59.32% 0.1464 237), oklch(83.71% 0.1115 224.62));
+  --warning: light-dark(oklch(55.45% 0.1694 46.34), oklch(86.85% 0.1493 85.26));
+  --caution: light-dark(oklch(66.1% 0.1863 54.01), oklch(80.84% 0.1851 77.29));
+
+  --shadow: 0 2px 8px light-dark(rgb(8 20 37 / 0.1), rgb(0 0 0 / 0.35));
+
+  --radius: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  --sidebar-width: 17.5rem;
+  --header-height: 4.25rem;
+
+  --docsearch-primary-color: light-dark(var(--steel-800), var(--mint-300));
+  --docsearch-highlight-color: var(--accent);
+  --docsearch-text-color: var(--text);
+  --docsearch-muted-color: var(--text-muted);
+  --docsearch-logo-color: var(--text-faint);
+  --docsearch-container-background: light-dark(color-mix(in oklab, var(--steel-950) 45%, transparent), rgb(0 0 0 / 0.6));
+  --docsearch-modal-background: var(--popover);
+  --docsearch-modal-shadow: var(--shadow);
+  --docsearch-searchbox-background: var(--surface-subtle);
+  --docsearch-searchbox-focus-background: var(--surface-subtle);
+  --docsearch-searchbox-shadow: inset 0 0 0 1px var(--border-strong);
+  --docsearch-hit-color: var(--text);
+  --docsearch-hit-active-color: light-dark(white, var(--steel-900));
+  --docsearch-hit-background: var(--surface-subtle);
+  --docsearch-hit-shadow: none;
+  --docsearch-key-gradient: var(--surface-subtle);
+  --docsearch-key-shadow: none;
+  --docsearch-footer-background: var(--popover);
+  --docsearch-footer-shadow: 0 -1px 0 0 var(--border);
+}
+
+/* set by the theme switcher; "system" leaves both schemes allowed */
+:root[data-scheme="light"] {
+  color-scheme: light;
+}
+
+:root[data-scheme="dark"] {
+  color-scheme: dark;
+}
