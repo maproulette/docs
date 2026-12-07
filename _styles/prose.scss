@@ -1,17 +1,14 @@
-/* Long-form content styling. Type scale, code, tables and callouts are built
- * from the same tokens the app's Card / Table / Alert components use. */
-
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
-  color: var(--mr-text-strong);
+  color: var(--text);
   font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.25;
-  scroll-margin-top: calc(var(--mr-header-height) + 1rem);
+  scroll-margin-top: calc(var(--header-height) + 1rem);
 }
 
 h1 {
@@ -23,7 +20,7 @@ h2 {
   font-size: 1.5rem;
   margin: 2.5rem 0 1rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--mr-border);
+  border-bottom: 1px solid var(--border);
 }
 
 h3 {
@@ -49,67 +46,59 @@ ol {
   padding-left: 1.5rem;
 }
 
-li {
-  margin: 0.25rem 0;
-}
-
 li > ul,
 li > ol {
-  margin: 0.25rem 0;
+  margin: 0;
 }
 
 b,
 strong {
   font-weight: 600;
-  color: var(--mr-text-strong);
+  color: var(--text);
 }
 
 hr {
   border: 0;
-  border-top: 1px solid var(--mr-border);
+  border-top: 1px solid var(--border);
   margin: 2.5rem 0;
 }
 
-/* ------------------------------------------------------------------ links --- */
+/* links */
 
-/* Mirrors the app's `link` utility: underlined with a 4px offset, going green
- * on hover, in both themes. Scoped to the content column so it can't reach
- * into the header, the sidebar, or DocSearch's own modal. */
 main a,
 main a:visited {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
-  transition: color 150ms;
 }
 
 main a:hover {
-  color: var(--mr-accent);
+  color: var(--accent);
 }
 
-/* ------------------------------------------------------------------- code --- */
+/* code */
 
 pre,
 code,
 kbd,
 samp {
-  font-family: var(--mr-font-mono);
+  font-family: var(--font-mono);
   font-size: 0.875em;
 }
 
 code {
-  background: var(--mr-code-bg);
-  border: 1px solid var(--mr-code-border);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
   border-radius: 0.25rem;
   padding: 0.1em 0.3em;
   white-space: break-spaces;
 }
 
 pre {
-  background: var(--mr-code-bg);
-  border: 1px solid var(--mr-code-border);
-  border-radius: var(--mr-radius-lg);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
   padding: 1rem;
   margin: 0 0 1.25rem;
   overflow-x: auto;
@@ -123,40 +112,39 @@ pre > code {
   white-space: pre;
 }
 
-/* Keyboard keys, used heavily on the shortcuts page. */
 kbd {
   display: inline-block;
   min-width: 1.5rem;
   padding: 0.125rem 0.375rem;
-  border: 1px solid var(--mr-border-strong);
+  border: 1px solid var(--border-strong);
   border-bottom-width: 2px;
   border-radius: 0.375rem;
-  background: var(--mr-surface);
-  color: var(--mr-text-strong);
+  background: var(--surface);
+  color: var(--text);
   font-size: 0.75rem;
-  font-family: var(--mr-font-sans);
+  font-family: var(--font-sans);
   font-weight: 500;
   line-height: 1.25;
   text-align: center;
   white-space: nowrap;
 }
 
-/* ------------------------------------------------------------------ media --- */
+/* media */
 
 img,
 video {
   display: block;
   max-width: 100%;
-  border-radius: var(--mr-radius-lg);
-  border: 1px solid var(--mr-border);
-  background: var(--mr-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
 }
 
 img[width][height] {
-  height: auto; /* Preserve aspect ratio */
+  height: auto;
 }
 
-/* ----------------------------------------------------------------- tables --- */
+/* tables */
 
 table {
   width: 100%;
@@ -171,11 +159,11 @@ th,
 td {
   padding: 0.625rem 0.75rem;
   text-align: left;
-  border-bottom: 1px solid var(--mr-border);
+  border-bottom: 1px solid var(--border);
 }
 
 thead th {
-  color: var(--mr-text-muted);
+  color: var(--text-muted);
   font-size: 0.8125rem;
   font-weight: 500;
   white-space: nowrap;
@@ -185,19 +173,18 @@ tbody tr:last-child td {
   border-bottom: 0;
 }
 
-/* ------------------------------------------------------- callouts / notes --- */
+/* callouts / notes */
 
-/* Kramdown renders `>` blocks as blockquotes; the app's Alert component is the
- * closest equivalent, so borrow its shape. Add `{: .warning}` or `{: .legacy}`
- * for the other variants. */
+/* add `{: .warning}`, `{: .caution}` or `{: .legacy}` after a blockquote for
+   the other variants */
 blockquote {
   margin: 0 0 1.25rem;
   padding: 0.875rem 1rem;
-  border: 1px solid var(--mr-border);
-  border-left: 3px solid var(--mr-info);
-  border-radius: var(--mr-radius);
-  background: var(--mr-surface);
-  color: var(--mr-text);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--info);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
 }
 
 blockquote > :last-child {
@@ -205,25 +192,23 @@ blockquote > :last-child {
 }
 
 blockquote.warning {
-  border-left-color: var(--mr-warning);
+  border-left-color: var(--warning);
 }
 
 blockquote.caution {
-  border-left-color: var(--mr-caution);
+  border-left-color: var(--caution);
 }
 
-/* Used to flag documentation for behaviour that the current MapRoulette
- * frontend no longer provides. */
 blockquote.legacy {
-  border-left-color: var(--mr-text-faint);
-  color: var(--mr-text-muted);
+  border-left-color: var(--text-faint);
+  color: var(--text-muted);
 }
 
-/* ------------------------------------------------------------- footnotes --- */
+/* footnotes */
 
 .footnotes {
-  border-top: 1px solid var(--mr-border);
-  color: var(--mr-text-muted);
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
   font-size: 0.875rem;
   margin-top: 2.5rem;
   padding-top: 1.5rem;
@@ -233,7 +218,6 @@ blockquote.legacy {
   margin: 0.5em 0;
 }
 
-/* Side-by-side screenshot rows used on a few pages. */
 .figure-row {
   display: flex;
   flex-wrap: wrap;

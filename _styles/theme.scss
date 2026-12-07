@@ -1,155 +1,88 @@
-/* Design tokens based on the MapRoulette app (see maproulette3 src/main.css and
- * src/styles/palette.css): the steel, mint, ocean, mango and coral scales and
- * the semantic tokens built on them. */
+/* colors from the app's src/styles/palette.css */
 
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
 
-  --mr-steel-50: oklch(97.5% 0.0062 255.47);
-  --mr-steel-100: oklch(95.26% 0.0114 252.09);
-  --mr-steel-200: oklch(90.44% 0.0227 260.72);
-  --mr-steel-300: oklch(83.14% 0.035 257.86);
-  --mr-steel-400: oklch(70.03% 0.0483 257.61);
-  --mr-steel-500: oklch(56.05% 0.0583 257.38);
-  --mr-steel-600: oklch(46.01% 0.0625 258);
-  --mr-steel-700: oklch(36.94% 0.0637 258.28);
-  --mr-steel-800: oklch(30.1% 0.0689 257.37);
-  --mr-steel-900: oklch(23.44% 0.0497 257.55);
-  --mr-steel-950: oklch(19.03% 0.0389 257.07);
-  --mr-mint-200: oklch(92.52% 0.0841 155.48);
-  --mr-mint-300: oklch(88.37% 0.1455 147.91);
-  --mr-mint-400: oklch(79.28% 0.2112 151.34);
-  --mr-mint-500: oklch(72.37% 0.2209 149.28);
-  --mr-mint-600: oklch(62.73% 0.1955 148.93);
-  --mr-mint-700: oklch(52.71% 0.1551 149.77);
-  --mr-mint-800: oklch(44.81% 0.1199 151);
+  --steel-50: oklch(97.5% 0.0062 255.47);
+  --steel-100: oklch(95.26% 0.0114 252.09);
+  --steel-200: oklch(90.44% 0.0227 260.72);
+  --steel-300: oklch(83.14% 0.035 257.86);
+  --steel-400: oklch(70.03% 0.0483 257.61);
+  --steel-500: oklch(56.05% 0.0583 257.38);
+  --steel-600: oklch(46.01% 0.0625 258);
+  --steel-700: oklch(36.94% 0.0637 258.28);
+  --steel-800: oklch(30.1% 0.0689 257.37);
+  --steel-900: oklch(23.44% 0.0497 257.55);
+  --steel-950: oklch(19.03% 0.0389 257.07);
+  --mint-300: oklch(88.37% 0.1455 147.91);
+  --mint-500: oklch(72.37% 0.2209 149.28);
+  --mint-700: oklch(52.71% 0.1551 149.77);
 
-  --mr-bg: white;
-  --mr-bg-gradient: none;
-  --mr-surface: white;                    /* --card */
-  --mr-surface-subtle: var(--mr-steel-50); /* --inset */
-  --mr-surface-hover: var(--mr-steel-100); /* --muted-strong */
-  --mr-popover: white;
+  --bg: light-dark(white, var(--steel-950));
+  --bg-gradient: linear-gradient(
+    to right,
+    light-dark(white, oklch(0.29 0.05 168)),
+    light-dark(white, oklch(0.215 0.05 252))
+  );
+  --surface: light-dark(white, color-mix(in oklab, var(--steel-950) 50%, transparent));
+  --surface-subtle: light-dark(var(--steel-50), color-mix(in oklab, var(--steel-950) 45%, transparent));
+  --popover: light-dark(white, #071d29);
 
-  --mr-text: black;
-  --mr-text-strong: black;
-  --mr-text-muted: var(--mr-steel-600);
-  --mr-text-faint: var(--mr-steel-500);
+  --text: light-dark(black, white);
+  --text-muted: light-dark(var(--steel-600), var(--steel-300));
+  --text-faint: light-dark(var(--steel-500), var(--steel-400));
 
-  --mr-border: var(--mr-steel-200);
-  --mr-border-strong: var(--mr-steel-300);
+  --border: light-dark(var(--steel-200), var(--steel-700));
+  --border-strong: light-dark(var(--steel-300), var(--steel-600));
 
-  --mr-accent: var(--mr-mint-700);       /* --link */
-  --mr-accent-hover: var(--mr-mint-800);
-  --mr-accent-subtle: color-mix(in oklab, var(--mr-mint-500) 14%, transparent);
+  --accent: light-dark(var(--mint-700), var(--mint-300));
+  --accent-subtle: color-mix(in oklab, light-dark(var(--mint-500), var(--mint-300)) 14%, transparent);
+  --ring: light-dark(var(--mint-500), var(--mint-300));
 
-  --mr-info: oklch(59.32% 0.1464 237);    /* ocean-600 */
-  --mr-warning: oklch(55.45% 0.1694 46.34); /* mango-700 */
-  --mr-caution: oklch(66.1% 0.1863 54.01); /* mango-600 */
-  --mr-danger: oklch(58% 0.2472 24.06);    /* coral-600 */
+  --info: light-dark(oklch(59.32% 0.1464 237), oklch(83.71% 0.1115 224.62));
+  --warning: light-dark(oklch(55.45% 0.1694 46.34), oklch(86.85% 0.1493 85.26));
+  --caution: light-dark(oklch(66.1% 0.1863 54.01), oklch(80.84% 0.1851 77.29));
 
-  --mr-code-bg: var(--mr-steel-50);
-  --mr-code-border: var(--mr-steel-200);
+  --shadow: 0 2px 8px light-dark(rgb(8 20 37 / 0.1), rgb(0 0 0 / 0.35));
 
-  --mr-shadow-color: rgb(8 20 37 / 0.1);
-  --mr-shadow-xs: none;
-  --mr-shadow-sm: none;
-  --mr-shadow-lg: 0 2px 8px var(--mr-shadow-color);
+  --radius: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
 
-  /* rounded-lg / rounded-xl / rounded-full in the app */
-  --mr-radius: 0.5rem;
-  --mr-radius-lg: 0.75rem;
-  --mr-radius-full: 9999px;
-
-  --mr-ring: var(--mr-mint-500);
-
-  --mr-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, sans-serif;
-  --mr-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
     "Liberation Mono", monospace;
 
-  --mr-sidebar-width: 17.5rem;
-  --mr-header-height: 4.25rem;
-}
+  --sidebar-width: 17.5rem;
+  --header-height: 4.25rem;
 
-:root.dark {
-  color-scheme: dark;
-
-  --mr-bg: var(--mr-steel-950);
-  --mr-bg-gradient: linear-gradient(to right, oklch(0.29 0.05 168), oklch(0.215 0.05 252));
-  --mr-surface: color-mix(in oklab, var(--mr-steel-950) 50%, transparent);       /* --panel */
-  --mr-surface-subtle: color-mix(in oklab, var(--mr-steel-950) 45%, transparent); /* --inset */
-  --mr-surface-hover: color-mix(in oklab, var(--mr-steel-600) 35%, transparent);  /* --muted */
-  --mr-popover: #071d29;
-
-  --mr-text: white;
-  --mr-text-strong: white;
-  --mr-text-muted: var(--mr-steel-300);
-  --mr-text-faint: var(--mr-steel-400);
-
-  --mr-border: var(--mr-steel-700);
-  --mr-border-strong: var(--mr-steel-600);
-
-  --mr-accent: var(--mr-mint-300);
-  --mr-accent-hover: var(--mr-mint-200);
-  --mr-accent-subtle: color-mix(in oklab, var(--mr-mint-300) 14%, transparent);
-
-  --mr-info: oklch(83.71% 0.1115 224.62);   /* ocean-300 */
-  --mr-warning: oklch(86.85% 0.1493 85.26); /* mango-300 */
-  --mr-caution: oklch(80.84% 0.1851 77.29); /* mango-400 */
-  --mr-danger: oklch(70.67% 0.1916 19.27);  /* coral-400 */
-
-  --mr-code-bg: color-mix(in oklab, var(--mr-steel-950) 45%, transparent);
-  --mr-code-border: var(--mr-steel-700);
-
-  --mr-shadow-color: rgb(0 0 0 / 0.35);
-  --mr-shadow-lg: 0 2px 8px var(--mr-shadow-color);
-
-  --mr-ring: var(--mr-mint-300);
-}
-
-/* Algolia DocSearch, themed with the tokens above so the search button and the
- * search modal match the app's Input, Card and Dialog components rather than
- * DocSearch's defaults. Driven through DocSearch's own custom properties
- * wherever possible, so it survives upgrades; see components.scss for the few
- * places a variable doesn't reach. */
-:root {
-  --docsearch-primary-color: var(--mr-steel-800); /* --primary — active hit */
-  --docsearch-highlight-color: var(--mr-accent);
-  --docsearch-text-color: var(--mr-text);
-  --docsearch-muted-color: var(--mr-text-muted);
-  --docsearch-logo-color: var(--mr-text-faint);
-  --docsearch-icon-stroke-width: 2;
-  --docsearch-spacing: 0.75rem;
-
-  --docsearch-container-background: color-mix(in oklab, var(--mr-steel-950) 45%, transparent);
-  --docsearch-modal-width: 38rem;
-  --docsearch-modal-height: 32rem;
-  --docsearch-modal-background: var(--mr-popover);
-  --docsearch-modal-shadow: var(--mr-shadow-lg);
-
-  --docsearch-searchbox-height: 2.75rem;
-  --docsearch-searchbox-background: var(--mr-surface-subtle);
-  --docsearch-searchbox-focus-background: var(--mr-surface-subtle);
-  --docsearch-searchbox-shadow: inset 0 0 0 1px var(--mr-border-strong);
-
-  --docsearch-hit-height: 3rem;
-  --docsearch-hit-color: var(--mr-text);
-  --docsearch-hit-active-color: #ffffff;
-  --docsearch-hit-background: var(--mr-surface-subtle);
+  --docsearch-primary-color: light-dark(var(--steel-800), var(--mint-300));
+  --docsearch-highlight-color: var(--accent);
+  --docsearch-text-color: var(--text);
+  --docsearch-muted-color: var(--text-muted);
+  --docsearch-logo-color: var(--text-faint);
+  --docsearch-container-background: light-dark(color-mix(in oklab, var(--steel-950) 45%, transparent), rgb(0 0 0 / 0.6));
+  --docsearch-modal-background: var(--popover);
+  --docsearch-modal-shadow: var(--shadow);
+  --docsearch-searchbox-background: var(--surface-subtle);
+  --docsearch-searchbox-focus-background: var(--surface-subtle);
+  --docsearch-searchbox-shadow: inset 0 0 0 1px var(--border-strong);
+  --docsearch-hit-color: var(--text);
+  --docsearch-hit-active-color: light-dark(white, var(--steel-900));
+  --docsearch-hit-background: var(--surface-subtle);
   --docsearch-hit-shadow: none;
-
-  --docsearch-key-gradient: var(--mr-surface-subtle);
+  --docsearch-key-gradient: var(--surface-subtle);
   --docsearch-key-shadow: none;
-
-  --docsearch-footer-height: 3rem;
-  --docsearch-footer-background: var(--mr-popover);
-  --docsearch-footer-shadow: 0 -1px 0 0 var(--mr-border);
+  --docsearch-footer-background: var(--popover);
+  --docsearch-footer-shadow: 0 -1px 0 0 var(--border);
 }
 
-:root.dark {
-  --docsearch-primary-color: var(--mr-mint-300); /* --primary in dark */
-  --docsearch-hit-active-color: var(--mr-steel-900);
-  --docsearch-container-background: rgb(0 0 0 / 0.6);
-  --docsearch-modal-shadow: 0 0 0 1px var(--mr-border), 0 16px 40px rgba(0, 0, 0, 0.5);
+/* set by the theme switcher; "system" leaves both schemes allowed */
+:root[data-scheme="light"] {
+  color-scheme: light;
+}
+
+:root[data-scheme="dark"] {
+  color-scheme: dark;
 }

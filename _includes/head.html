@@ -8,20 +8,8 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
 
-  <!-- Resolve the theme before the first paint so the page never flashes the
-       wrong one. Mirrors the app's ThemeProvider: an 'app-theme' preference of
-       system/light/dark, applied as a class on <html>. -->
   <script>
-    (function () {
-      try {
-        var stored = localStorage.getItem("app-theme") || "system";
-        var dark = stored === "dark" || (stored === "system" &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches);
-        document.documentElement.classList.toggle("dark", dark);
-      } catch (e) {
-        /* Private browsing can throw on localStorage; light is a fine default. */
-      }
-    })();
+    document.documentElement.dataset.scheme = localStorage.scheme || "system";
   </script>
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3.9.0">

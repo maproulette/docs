@@ -1,33 +1,19 @@
-/* Rouge syntax highlighting, driven by tokens so code blocks are legible in
- * both themes (the previous palette only worked on a dark background). */
+/* rouge syntax highlighting */
 
 :root {
-  --hl-text: black;
-  --hl-comment: #6e7781;
-  --hl-keyword: #cf222e;
-  --hl-string: #0a3069;
-  --hl-number: #0550ae;
-  --hl-name: #953800;
-  --hl-function: #8250df;
-  --hl-tag: #116329;
-  --hl-error: #b91c1c;
-}
-
-:root.dark {
-  --hl-text: white;
-  --hl-comment: #8b8878;
-  --hl-keyword: #f92672;
-  --hl-string: #e6db74;
-  --hl-number: #ae81ff;
-  --hl-name: #a6e22e;
-  --hl-function: #a6e22e;
-  --hl-tag: #f92672;
-  --hl-error: #ff6b8a;
+  --hl-comment: light-dark(#6e7781, #8b8878);
+  --hl-keyword: light-dark(#cf222e, #f92672);
+  --hl-string: light-dark(#0a3069, #e6db74);
+  --hl-number: light-dark(#0550ae, #ae81ff);
+  --hl-name: light-dark(#953800, #a6e22e);
+  --hl-function: light-dark(#8250df, #a6e22e);
+  --hl-tag: light-dark(#116329, #f92672);
+  --hl-error: light-dark(#b91c1c, #ff6b8a);
 }
 
 .highlight,
 .highlight pre {
-  color: var(--hl-text);
+  color: var(--text);
 }
 
 .highlight table td { padding: 5px; }
@@ -81,7 +67,7 @@
 .highlight .n, .highlight .py, .highlight .nx, .highlight .ni,
 .highlight .nv, .highlight .vm, .highlight .vc, .highlight .vg,
 .highlight .vi, .highlight .bp, .highlight .w {
-  color: var(--hl-text);
+  color: var(--text);
 }
 
 /* errors and tracebacks */
