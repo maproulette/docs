@@ -23,8 +23,6 @@ sections:
     title: Creating and Managing Challenges
   - dir: teams
     title: Working as a Team
-  - dir: server-admin
-    title: Server Admin
 
 defaults:
   - scope: { path: "" } # empty string matches all files in the project
