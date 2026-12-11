@@ -1,5 +1,6 @@
 ---
 title: Tag Fix Challenges
+outdated: true
 ---
 
 [Learn about creating tag fix challenges](/documentation/creating-cooperative-challenges/#creating-tag-fix-challenges)

@@ -1,5 +1,6 @@
 ---
 title: Exporting Challenge Data
+outdated: true
 ---
 
 MapRoulette allows challenge managers to export their challenge data in either CSV format (suitable for spreadsheet applications) or as GeoJSON.

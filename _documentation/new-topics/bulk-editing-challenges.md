@@ -1,5 +1,6 @@
 ---
 title: Bulk Editing Challenges
+outdated: true
 ---
 
 Project owners can now **Bulk-edit** challenges within the same project.  While this feature isn't as robust as editing a single challenge individually, there are a few fields that allow you to edit multiple challenges for quality of life purposes.

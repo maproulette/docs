@@ -1,5 +1,6 @@
 ---
 title: Using Overpass to create Challenges
+outdated: true
 ---
 
 Overpass is a powerful query language for OSM. You can ask it things like "Show me all water fountains in Rome" or "Show me banks that are more than 1km away from a police station".

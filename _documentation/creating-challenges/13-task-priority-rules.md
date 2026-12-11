@@ -1,5 +1,6 @@
 ---
 title: Prioritizing Tasks
+outdated: true
 ---
 
 Tasks within a challenge can be prioritized by challenge managers as high, medium, or low priority. Available higher priority tasks will generally be served to mappers ahead of lower priority tasks. (See below for details about how rules are applied.)

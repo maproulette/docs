@@ -1,5 +1,6 @@
 ---
 title: Challenge Visibility and Discovery
+outdated: true
 ---
 
 Challenges are publicly discoverable (e.g. through search results) only if both the challenge *and* its parent project are set to visible. If either is not visible, the challenge will not be discoverable and will not appear in search results.

@@ -1,5 +1,6 @@
 ---
 title: Projects and Project Managers
+outdated: true
 ---
 
 MapRoulette provides lots of project and team tooling for users to collaborate.  One feature that assists with this is the Project Managers widget in the Project overview page.

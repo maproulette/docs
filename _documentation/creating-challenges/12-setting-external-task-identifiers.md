@@ -1,5 +1,6 @@
 ---
 title: 'Setting external task IDs (e.g. OSM IDs)'
+outdated: true
 ---
 
 When possible, MapRoulette will assign your tasks unique external identifiers based on the fields or properties of their GeoJSON feature. It's common to use OSM ids for this purpose for features that have one. Among other things, using an OSM id allows MapRoulette to pass the id to editors like iD and JOSM so that they can preselect the feature during editing.

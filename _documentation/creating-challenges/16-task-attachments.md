@@ -1,5 +1,6 @@
 ---
 title: Task Attachments
+outdated: true
 ---
 
 MapRoulette offers the ability to attach data to tasks. That data may simply travel along with the task, perhaps to be consumed by external processes, or -- depending on the kind of data -- it may be utilized during task completion to present mappers with additional information or context.

@@ -1,5 +1,6 @@
 ---
 title: Rebuilding (Updating) Task Data
+outdated: true
 ---
 
 As a challenge owner, you may wish to occasionally rebuild the tasks in your challenge with more recent data to add new tasks, update existing ones, and clear out untouched stale ones that no longer need to be addressed.

@@ -1,5 +1,6 @@
 ---
 title: Challenge Comments
+outdated: true
 ---
 
 In an effort to provide more tooling for users to contact challenge owners, **Challenge Comments** have been added as a feature in addition to Task Comments.  This allows users to address issues or assessments that could be systemic beyond just one task, and to get clarity from the owner or recommend changes without need to flag or report a challenge.  

@@ -1,5 +1,6 @@
 ---
 title: Setting your default OSM Editor
+outdated: true
 ---
 
 When you click _Edit_ in a Task, you are sent to an OSM Editor to edit OSM and resolve the task. Everyone has their own preference of OSM Editor, and you can set this preference in your [User Settings](https://maproulette.org/user/profile).

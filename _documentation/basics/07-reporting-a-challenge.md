@@ -1,5 +1,6 @@
 ---
 title: Reporting A Challenge
+outdated: true
 ---
 
 From time to time, a Challenge is created in MapRoulette that is poorly designed. The instructions may be unclear or even tell mappers to 'fix' the map in a way that goes against OSM best practices and conventions. Bad Challenges have no place in MapRoulette and we want you to be confident that we will deal with them if we need to.

@@ -1,5 +1,6 @@
 ---
 title: Earning Points and the Leaderboard
+outdated: true
 ---
 
 Points are awarded for each task that is completed as follows:

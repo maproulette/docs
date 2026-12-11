@@ -1,5 +1,6 @@
 ---
 title: Creating a Challenge
+outdated: true
 ---
 
 Creating a challenge starts with a good challenge idea. Good challenges have tasks that:

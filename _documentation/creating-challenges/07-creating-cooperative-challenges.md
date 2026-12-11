@@ -1,5 +1,6 @@
 ---
 title: Cooperative Challenges
+outdated: true
 ---
 
 Cooperative Challenges allow in-progress (uncommitted) mapping work to be packaged with tasks so that mappers don't have to do all the work themselves from scratch. When a mapper chooses to edit the task in MapRoulette, the in-progress work will automatically be loaded into the mapper's editor so that they can verify and complete the work as needed.

@@ -1,5 +1,6 @@
 ---
 title: Short-codes in Comments
+outdated: true
 ---
 
 MapRoulette offers a "short-code" mechanism in Task comments for providing enhanced references to things like OpenStreetMap nodes/ways/relations and zoom/lat/lon map viewports. Short-codes are always surrounded by brackets (`[` and `]`).

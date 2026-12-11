@@ -1,5 +1,6 @@
 ---
 title: Styling Task Features
+outdated: true
 ---
 
 MapRoulette offers two different approaches to styling tasks:

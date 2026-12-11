@@ -1,5 +1,6 @@
 ---
 title: Notifications and Email
+outdated: true
 ---
 
 You can now get notified of events in MapRoulette that may be important to you. The notifications will show up in the new Inbox that you can find in the user dropdown menu. If you have new notifications, there will be a red dot:

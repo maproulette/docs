@@ -1,5 +1,6 @@
 ---
 title: Templating in Challenge Instructions
+outdated: true
 ---
 
 MapRoulette supports [mustache-tag replacement](/documentation/mustache-tag-replacement/) in Challenge Instructions, as well as special short codes that can be used to embed basic form fields, make data easily copyable to the user's clipboard, etc.

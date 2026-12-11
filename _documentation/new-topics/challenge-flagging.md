@@ -1,5 +1,6 @@
 ---
 title: Challenge Flagging
+outdated: true
 ---
 
 Challenge flagging allows mappers to report any questionable encounters within a challenge that did not meet quality standards.

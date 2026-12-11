@@ -1,5 +1,6 @@
 ---
 title: Rapid Editor
+outdated: true
 ---
 
 In collaberation with our friends over at Rapid, we've integrated a way for you to submit map edits within MapRoulette instead of being directed to a separate application.

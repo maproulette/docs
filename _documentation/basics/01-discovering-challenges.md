@@ -1,5 +1,6 @@
 ---
 title: Discovering Interesting Tasks and Challenges
+outdated: true
 ---
 
 How do you find things that you are interested in fixing? MapRoulette offers a number of ways that we'll talk about on this page.

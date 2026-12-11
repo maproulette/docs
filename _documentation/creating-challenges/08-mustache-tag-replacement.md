@@ -1,5 +1,6 @@
 ---
 title: Mustache Tag Replacement
+outdated: true
 ---
 
 MapRoulette makes it easy to embed the value of task feature properties (or workspace properties) in allowed places, such as challenge instructions or the Custom URLs widget, using Mustache template syntax.

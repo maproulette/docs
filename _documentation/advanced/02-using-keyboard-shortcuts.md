@@ -1,5 +1,6 @@
 ---
 title: Using Keyboard Shortcuts
+outdated: true
 ---
 
 A number of keyboard shortcuts are available when completing tasks. The latest shortcuts can always be seen for the current step by expanding the More Options box in the sidebar and then clicking View Keyboard Shortcuts.
