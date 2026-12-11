@@ -61,6 +61,3 @@ MapRoulette Challenges cover the entire world. But if you only want to filter fo
 If you allow browser geolocation, you can also use 'Near Me' to focus on Challenges that cover your current location.
 
 > The location filters use the Challenges' bounding boxes to match location. It is not guaranteed that all Challenges in the results list will actually have Tasks within the map extent.
-
-See also [Virtual Challenges](/documentation/editing-virtual-challenges/) for a different way to work on all Tasks within a small geographical area.
-
