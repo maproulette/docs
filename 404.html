@@ -27,12 +27,13 @@ layout: default
 </main>
 
 <script type="module">
-// URLs on the old site started with /en-us/ which isn't a valid locale;
-// we'll redirect these to the correct /en-US/ so that old links don't break.
-if (window.location.pathname.startsWith("/en-us/")) {
-  window.location.replace(window.location.pathname.replace("/en-us/", "/en-US/"));
-} else if (window.location.pathname.startsWith("/documentation/")
-  || window.location.pathname.startsWith("/screencasts/")) {
-  window.location.replace('/en-US' + window.location.pathname);
+// the old multilingual site put a language in front of every path, e.g.
+// /en-US/documentation/<slug>/ (or /en-us/, /fr-FR/, ...). redirect those to
+// the same page without it.
+const match = location.pathname.match(
+  /^\/[a-z]{2,3}(?:[-_][a-z]{2,3})?(\/(?:(?:documentation|screencasts)\/.*)?)?$/i
+);
+if (match) {
+  location.replace((match[1] || "/") + location.search + location.hash);
 }
 </script>

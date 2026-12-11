@@ -10,26 +10,21 @@ collections:
   screencasts:
     output: true
 
-
-# list of enabled (translated) locales
-locales:
-  - en-US
-  # - de-DE
-  # - es
-  # - fr-FR
-  # - nl
-  # - pt-PT
-  # - ru
-
-# specifies the order of sections in the sidebar. each entry should match the
-# name of a directory in _docs
+# specifies the order and titles of sections in the sidebar. each dir should
+# match the name of a directory in _documentation
 sections:
-  - new-topics
-  - basics
-  - advanced
-  - creating-challenges
-  - teams
-  - server-admin
+  - dir: new-topics
+    title: New Topics/Features
+  - dir: basics
+    title: Basics
+  - dir: advanced
+    title: Advanced Topics
+  - dir: creating-challenges
+    title: Creating and Managing Challenges
+  - dir: teams
+    title: Working as a Team
+  - dir: server-admin
+    title: Server Admin
 
 defaults:
   - scope: { path: "" } # empty string matches all files in the project

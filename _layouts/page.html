@@ -7,11 +7,9 @@ layout: default
     <summary>Documentation</summary>
     <ul>
       {% for section in site.sections %}
-        {% assign key = "section." | append: section %}
-        {% assign name = site.data.translations[page.lang][key] | default: site.data.translations["en-US"][key] %}
-        {% assign docs = site.documentation | where: "section", section | where: "lang", page.lang | sort: "order" %}
+        {% assign docs = site.documentation | where: "section", section.dir | sort: "order" %}
         <li>
-          <h3>{{ name }}</h3>
+          <h3>{{ section.title }}</h3>
           <ul>
             {% for doc in docs %}
               <li><a href="{{ doc.url }}"{% if doc.url == page.url %} aria-current="page"{% endif %}>{{ doc.title }}</a></li>
@@ -23,7 +21,7 @@ layout: default
       <li>
         <h3>Screencasts</h3>
         <ul>
-          {% assign screencasts = site.screencasts | where: "lang", page.lang | sort: "slug" %}
+          {% assign screencasts = site.screencasts | sort: "slug" %}
           {% for doc in screencasts %}
             <li><a href="{{ doc.url }}"{% if doc.url == page.url %} aria-current="page"{% endif %}>{{ doc.title }}</a></li>
           {% endfor %}
