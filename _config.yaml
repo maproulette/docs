@@ -16,12 +16,10 @@ collections:
 # specifies the order and titles of sections in the sidebar. each dir should
 # match the name of a directory in _documentation
 sections:
-  - dir: new-topics
-    title: New Topics/Features
-  - dir: basics
-    title: Basics
-  - dir: advanced
-    title: Advanced Topics
+  - dir: getting-started
+    title: Getting Started
+  - dir: mapping
+    title: Mapping
   - dir: creating-challenges
     title: Creating Challenges
   - dir: teams
