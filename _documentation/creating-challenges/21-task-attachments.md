@@ -8,6 +8,7 @@ MapRoulette offers the ability to attach data to tasks. That data may simply tra
 The initial implementation allows various kinds of data to be attached, but only reference layers (to be shown in JOSM) are specially supported during task completion. Special handling of other kinds of data, such as automatic display of attached street-level imagery, will be coming in future releases.
 
 > Note: the [mr-cli](https://www.npmjs.com/package/@maproulette/mr-cli) command-line utility now provides basic tooling for adding task attachments to your line-by-line GeoJSON files. See its [README](https://www.npmjs.com/package/@maproulette/mr-cli#attaching-data-to-tasks) for usage and examples.
+{: .info}
 
 ## Adding Attachments
 
@@ -78,6 +79,7 @@ These fields are always allowed regardless of the kind of attachment. Some may b
 ### Supported Kinds
 
 > Note: some kinds below are shown as "planned". They technically can still be used as attachments, but special handling has not yet been implemented (i.e. they will not be made available to the mapper during task completion) and the details are subject to change.
+{: .info}
 
 `referenceLayer` *(v3.6.5)*: A reference layer to be shown in editors (depending on editor support) during task completion. GeoJSON, OSM, and GPX layers are supported. `type` should be set to `geojson`, `osm`, or `gpx`. OSM and GPX data must be base64-encoded and should have `format` set to `xml` and encoding set to `base64`. No additional fields are required for GeoJSON. The `data` field should be set to the GeoJSON object or, for OSM and GPX, a string containing the base64-encoded XML data. By default, reference layers are locked in JOSM with no OpenStreetMap upload/download allowed. This behavior can be changed by including a `settings` object on the attachment with `layerLocked`, `uploadPolicy`, and `downloadPolicy` fields set as desired (see JOSM docs for appropriate values).
 

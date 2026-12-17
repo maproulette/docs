@@ -12,6 +12,7 @@ The following short-codes are currently supported:
 To reference a node, way, or relation, use `n`, `w`, or `r` followed by an optional space or slash, followed by the OSM id.
 
 > Note: `node`, `way`, or `relation` can also be fully spelled out, if preferred
+{: .info}
 
 **Examples:**
 
@@ -31,6 +32,7 @@ OSM Element short-codes will be displayed as browser links to an Overpass Turbo 
 To reference a map viewport of a specific location, use `v` followed by an optional space or slash, followed by slash-separated zoom, latitude, and longitude.
 
 > Note: `viewport` can also be fully spelled out, if preferred
+{: .info}
 
 **Examples:**
 

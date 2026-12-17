@@ -1,5 +1,8 @@
 title: MapRoulette Docs
 
+plugins:
+  - jekyll-redirect-from
+
 sass:
   load_paths:
     - _styles/
@@ -20,9 +23,16 @@ sections:
   - dir: advanced
     title: Advanced Topics
   - dir: creating-challenges
-    title: Creating and Managing Challenges
+    title: Creating Challenges
   - dir: teams
     title: Working as a Team
+  - dir: developers
+    title: For Developers
+    links:
+      - title: Setting up the Frontend
+        url: https://github.com/maproulette/maproulette-frontend/blob/main/DEVELOPMENT.md
+      - title: Setting up the Backend
+        url: https://github.com/maproulette/maproulette-backend/blob/main/README.md
 
 defaults:
   - scope: { path: "" } # empty string matches all files in the project

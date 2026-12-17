@@ -6,6 +6,7 @@ outdated: true
 Cooperative Challenges allow in-progress (uncommitted) mapping work to be packaged with tasks so that mappers don't have to do all the work themselves from scratch. When a mapper chooses to edit the task in MapRoulette, the in-progress work will automatically be loaded into the mapper's editor so that they can verify and complete the work as needed.
 
 > Note: JOSM is currently the only supported editor for Cooperative Challenges, but integration with additional editors is under way
+{: .info}
 
 Aside from the initial editing work being automatically loaded into the mapper's editor, the mapping workflow for Cooperative tasks is otherwise identical to normal tasks: the mapper still chooses to Edit the task, they still perform the editing work in their editor, they still upload and commit their work to OSM through their editor, and they still mark the task as Finished or another appropriate status in MapRoulette when complete.
 
@@ -19,7 +20,8 @@ The simplest way to create cooperative challenges is with the [mr-cli](https://w
 
 Cooperative challenges can also be created by including additional data with each task in the GeoJSON, including an [OSMChange (.osc)](https://wiki.openstreetmap.org/wiki/OsmChange) file that represents the in-progress work that is to be loaded into the mapper's editor for the task. The additional data should be included in a `cooperativeWork` object associated with each task's `FeatureCollection` in the challenge's [line-by-line GeoJSON](/documentation/line-by-line-geojson/) file.
 
-> :warning: Only [line-by-line GeoJSON](/documentation/line-by-line-geojson/) is supported for cooperative challenges. If you use a traditional GeoJSON format, your cooperativeWork section will simply be ignored and you will end up with normal tasks instead of cooperative tasks
+> Only [line-by-line GeoJSON](/documentation/line-by-line-geojson/) is supported for cooperative challenges. If you use a traditional GeoJSON format, your cooperativeWork section will simply be ignored and you will end up with normal tasks instead of cooperative tasks
+{: .warning}
 
 The structure of the `cooperativeWork` object is designed to be flexible to support various options, formats, and encodings in the future, but at the moment only a very specific combination of values is supported.
 
@@ -45,6 +47,7 @@ The following example demonstrates the structure, shown here over multiple lines
 ```
 <a id='creating-tag-fix-challenges'></a>
 > Note: the file contents must be Base64-encoded using the Base 64 Alphabet as specified in table 1 of [RFC 4648](https://www.ietf.org/rfc/rfc4648.txt) (sometimes referred to as "basic" Base64 encoding)
+{: .info}
 
 The `features` for each task are used for all the usual things by MapRoulette (rendering the task on maps, geographical indexing, task prioritization, searching for tasks by feature properties, etc.) but are _not_ incorporated into editing -- only the osc file is sent to the editor.
 
@@ -83,10 +86,12 @@ To aid with backwards compatibility, the GeoJSON structure of Tag Fix tasks is e
 A Tag Fix consists of one _independent_ (or parent) operation which includes one or more embedded _dependent_ (or child) operations.
 
 > Note: For ease of backward compatibility, the Tag Fix operations are taken from a subset of the old quick fix operations and work (and are structured) identically
+{: .info}
 
 #### Independent Operations
 
 > Note: Any OSM ids referenced in an operation must be of the form of `elementType/numericId`, e.g. `node/123456789`
+{: .info}
 
 **modifyElement**
 
@@ -116,6 +121,7 @@ Example:
 Sets the value of one or more tags on the enclosing OSM element. This operation will add the tag if it does not yet exist on the element, or update the value of an existing tag if it does exist. `data` should be an object with tag names as keys.
 
 > Unlike an OSM changeset, which often requires a complete snapshot of the element data to be provided, a tag fix is intended to capture only the actual changes required to complete the task
+{: .info}
 
 Example:
 
