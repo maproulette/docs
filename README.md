@@ -8,15 +8,15 @@ If you would like to contribute to this documentation, thank you!
 
 ## Technical Details
 
-This site is built using [Jekyll](https://jekyllrb.com/).
+This site is built using [Jekyll](https://jekyllrb.com/), and deployed to GitHub Pages by a GitHub Actions workflow on every push to `main`.
 
-To build the website and preview it locally, you'll need to:
-1. Install a recent Ruby version (tested on Ruby 3.4.1)
-2. Run `gem install bundler` to install Bundler (a dependency manager for Ruby)
-3. Run `bundle install` to install Jekyll and a few other dependencies (listed in the Gemfile)
-4. Run `bundle exec jekyll serve` to build and start the website.
-5. Go to http://localhost:4000 in your browser to view the site.
+To build the website and preview it locally:
 
-After this, if you add or make edits to markdown files, HTML templates, etc, Jekyll will rebuild the site automatically, and you'll see the changes once you refresh the page in your browser. If you make changes to `_config.yaml` or any code in the `_plugins` directory, you'll need to restart Jekyll for the changes to take effect.
+1. Install the Ruby version listed in `mise.toml`. With [mise](https://mise.jdx.dev/), run `mise install`.
+2. Run `bundle install` to install Jekyll and the other dependencies listed in the Gemfile.
+3. Run `bundle exec jekyll serve` to build and serve the site.
+4. Go to http://localhost:4000 in your browser.
+
+Jekyll rebuilds the site when you edit Markdown files, templates or styles, so refresh the page to see your changes. If you change `_config.yaml` or anything in `_plugins/`, restart Jekyll.
 
 Search uses [Pagefind](https://pagefind.app/), which indexes the built site. To try search locally, run `npx pagefind@1.6.0 --site _site` (needs Node) after Jekyll has built the site. Jekyll leaves the index in place when it rebuilds, but it won't pick up your edits until you run Pagefind again.
