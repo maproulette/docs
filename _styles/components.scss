@@ -69,7 +69,8 @@
 .site-search {
   flex: 1 1 auto;
   min-width: 0;
-  max-width: 32rem;
+  max-width: 47rem;
+  margin-inline-end: auto;
 }
 
 /* pagefind sets `all: initial` on its elements, which drops the page's

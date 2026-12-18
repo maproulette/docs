@@ -79,6 +79,14 @@ body > header {
   width: 2rem;
 }
 
+/* HACK: line the search box up with the text column: header padding (1.25rem) +
+   this + header gap (1.5rem) = sidebar + main's padding (2.5rem) */
+@media (min-width: 60rem) {
+  .site-brand {
+    width: calc(var(--sidebar-width) - 0.25rem);
+  }
+}
+
 .site-brand-name {
   font-size: 1.25rem;
   line-height: 1.25rem;
