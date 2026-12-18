@@ -89,18 +89,22 @@ curl -X PATCH https://maproulette.org/api/v3/challenges/12345 \
 
 `GET /challenges?role=write` lists the challenges you can write to.
 
+## Lists and pages
+
+A list endpoint, such as `GET /challenges`, returns a JSON array. If there are more results, the response has a `Link` header with the URL of the next page. Request that URL (relative to `https://maproulette.org`) to get the next page. If the response has no `Link` header or returns no items, it means you've reached the end of the list.
+
 ## Following activity
 
 `GET /events` is a feed of what happens on your challenges: tasks resolved, skipped, commented on, reopened or closed, and changes to the challenges themselves, such as uploads and visibility changes. In order to see a challenge's events, you need a role on it and a token with the `challenges:read` scope.
 
-By default the feed covers every challenge you have a role on. `?challenge_id=123,456` limits it to specific challenges, and `type=resolved,commented` to specific event types. Each response has `items` and a `next_cursor`:
+By default the feed covers every challenge you have a role on. `?challenge_id=123,456` limits it to specific challenges, and `type=resolved,commented` to specific event types. Each response is an array of events; the `Link` header can be used to fetch the next page.
 
 ```sh
 curl -H "Authorization: Bearer $MR_TOKEN" \
   "https://maproulette.org/api/v3/events?challenge_id=12345&limit=1000"
 ```
 
-Pass `next_cursor` as `cursor` on your next request to get only the events since then. The feed has no last page: when there's nothing new, `items` is empty, and you poll again later with the same cursor. To skip the history and start from now, pass `cursor=now`. A cursor never skips an event, but the newest events can take a little while to appear.
+Save the URL from the `Link` header, and fetch it at a future time to get only the events since your last request. Unlike other lists, the feed has no last page: every response has a `Link` header. When you've caught up, the response has fewer events than `limit` (possibly none); wait a while before following the next link again. To skip the history and start from now, pass `cursor=now` on your first request. Following the links never skips an event, but the newest events can take a little while to appear.
 
 Please call this endpoint at a reasonable interval (like every hour) if possible; rate limits may be added later if it becomes necessary.
 
