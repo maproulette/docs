@@ -31,7 +31,7 @@ layout: default
 // /en-US/documentation/<slug>/ (or /en-us/, /fr-FR/, ...). redirect those to
 // the same page without it.
 const match = location.pathname.match(
-  /^\/[a-z]{2,3}(?:[-_][a-z]{2,3})?(\/(?:(?:documentation|screencasts)\/.*)?)?$/i
+  /^\/[a-z]{2,3}(?:[-_][a-z]{2,3})?(\/(?:documentation\/.*)?)?$/i
 );
 if (match) {
   location.replace((match[1] || "/") + location.search + location.hash);

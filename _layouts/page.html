@@ -20,16 +20,6 @@ layout: default
           </ul>
         </li>
       {% endfor %}
-
-      <li>
-        <h3>Screencasts</h3>
-        <ul>
-          {% assign screencasts = site.screencasts | sort: "slug" %}
-          {% for doc in screencasts %}
-            <li><a href="{{ doc.url }}"{% if doc.url == page.url %} aria-current="page"{% endif %}>{{ doc.title }}</a></li>
-          {% endfor %}
-        </ul>
-      </li>
     </ul>
   </details>
 </nav>

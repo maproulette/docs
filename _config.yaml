@@ -10,8 +10,6 @@ sass:
 collections:
   documentation:
     output: true
-  screencasts:
-    output: true
 
 # specifies the order and titles of sections in the sidebar. each dir should
 # match the name of a directory in _documentation
