@@ -18,3 +18,5 @@ To build the website and preview it locally, you'll need to:
 5. Go to http://localhost:4000 in your browser to view the site.
 
 After this, if you add or make edits to markdown files, HTML templates, etc, Jekyll will rebuild the site automatically, and you'll see the changes once you refresh the page in your browser. If you make changes to `_config.yaml` or any code in the `_plugins` directory, you'll need to restart Jekyll for the changes to take effect.
+
+Search uses [Pagefind](https://pagefind.app/), which indexes the built site. To try search locally, run `npx pagefind@1.6.0 --site _site` (needs Node) after Jekyll has built the site. Jekyll leaves the index in place when it rebuilds, but it won't pick up your edits until you run Pagefind again.

@@ -35,6 +35,10 @@ defaults:
     values:
       layout: "page"
 
+# pagefind writes its index into _site after the build
+keep_files:
+  - pagefind
+
 exclude:
   - CODE_OF_CONDUCT.md
   - LICENSE.md

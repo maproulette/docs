@@ -33,13 +33,13 @@ layout: default
   }
 </script>
 
-<main id="content">
+<main id="content" data-pagefind-body>
 {% if page.title %}
   <h1>{{ page.title }}</h1>
 {% endif %}
 
 {% if page.outdated %}
-  <blockquote class="warning" role="note">
+  <blockquote class="warning" role="note" data-pagefind-ignore>
     <p>This page hasn't been updated for MapRoulette 4 yet, so some of it may be wrong.</p>
   </blockquote>
 {% endif %}

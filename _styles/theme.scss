@@ -57,25 +57,22 @@
   --sidebar-width: 17.5rem;
   --header-height: 4.25rem;
 
-  --docsearch-primary-color: light-dark(var(--steel-800), var(--mint-300));
-  --docsearch-highlight-color: var(--accent);
-  --docsearch-text-color: var(--text);
-  --docsearch-muted-color: var(--text-muted);
-  --docsearch-logo-color: var(--text-faint);
-  --docsearch-container-background: light-dark(color-mix(in oklab, var(--steel-950) 45%, transparent), rgb(0 0 0 / 0.6));
-  --docsearch-modal-background: var(--popover);
-  --docsearch-modal-shadow: var(--shadow);
-  --docsearch-searchbox-background: var(--surface-subtle);
-  --docsearch-searchbox-focus-background: var(--surface-subtle);
-  --docsearch-searchbox-shadow: inset 0 0 0 1px var(--border-strong);
-  --docsearch-hit-color: var(--text);
-  --docsearch-hit-active-color: light-dark(white, var(--steel-900));
-  --docsearch-hit-background: var(--surface-subtle);
-  --docsearch-hit-shadow: none;
-  --docsearch-key-gradient: var(--surface-subtle);
-  --docsearch-key-shadow: none;
-  --docsearch-footer-background: var(--popover);
-  --docsearch-footer-shadow: 0 -1px 0 0 var(--border);
+  --pf-font: var(--font-sans);
+  --pf-text: var(--text);
+  --pf-text-secondary: var(--text-muted);
+  --pf-text-muted: var(--text-faint);
+  --pf-background: var(--popover);
+  --pf-border: var(--border);
+  --pf-border-focus: var(--border-strong);
+  --pf-hover: var(--surface-subtle);
+  --pf-mark: var(--accent);
+  --pf-skeleton: var(--surface-subtle);
+  --pf-skeleton-shine: var(--border);
+  --pf-outline-focus: var(--ring);
+  --pf-border-radius: var(--radius);
+  --pf-input-height: 2.5rem;
+  --pf-shadow-lg: var(--shadow);
+  --pf-modal-backdrop: light-dark(color-mix(in oklab, var(--steel-950) 45%, transparent), rgb(0 0 0 / 0.6));
 }
 
 /* set by the theme switcher; "system" leaves both schemes allowed */

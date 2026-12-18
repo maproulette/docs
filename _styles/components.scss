@@ -72,26 +72,28 @@
   max-width: 32rem;
 }
 
-.site-search .DocSearch-Button {
-  width: 100%;
-  height: 2.5rem;
-  margin: 0;
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--text-muted);
+/* pagefind sets `all: initial` on its elements, which drops the page's
+   color-scheme and makes light-dark() always pick light */
+pagefind-modal,
+pagefind-modal-trigger,
+pagefind-modal-header,
+pagefind-modal-body,
+pagefind-modal-footer,
+pagefind-input,
+pagefind-summary,
+pagefind-results,
+pagefind-keyboard-hints {
+  color-scheme: inherit;
 }
 
-.site-search .DocSearch-Button:hover {
-  box-shadow: none;
-  border-color: var(--text-faint);
+.site-search pagefind-modal-trigger {
+  display: block;
 }
 
-.DocSearch-Container {
-  backdrop-filter: blur(2px);
-}
-
-/* DocSearch draws its own focus ring on the search box */
-.DocSearch-Input:focus-visible {
-  outline: none;
+/* the label wraps on phones. !important because pagefind's selectors are
+   padded to id-level specificity */
+@media (max-width: 30rem) {
+  .site-search .pf-trigger-text {
+    display: none !important;
+  }
 }
